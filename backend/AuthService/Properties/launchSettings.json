@@ -1,0 +1,16 @@
+{
+  "profiles": {
+    "AuthService": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false,
+      "applicationUrl": "http://localhost:5240",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DemoLocalKey": "1",
+        "DemoSqlite": "0",
+        "ConnectionStrings__DefaultConnection": "Server=HP01\\SQLEXPRESS;Database=SaaSErpDemoFresh;Integrated Security=True;TrustServerCertificate=True"
+      }
+    }
+  }
+}

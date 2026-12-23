@@ -1,0 +1,45 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+
+# Visual Studio
+.vs/
+
+# Visual Studio Code
+.vscode/
+
+# Node.js / React / Vite
+node_modules/
+dist/
+*.log
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# SQL Server local database files
+*.mdf
+*.ldf
+*.bak
+
+# Local security files
+*.key
+*.pfx
+*.p12
+secrets.json
+
+# Windows
+Thumbs.db
+Desktop.ini
